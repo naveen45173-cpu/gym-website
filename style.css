@@ -1,0 +1,176 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+}
+
+h1 {
+    color: orange;
+    text-align: center;
+}
+
+h2 {
+    color: orange;
+}
+button {
+    background-color: orange;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkorange;
+}
+nav {
+    background-color: #222;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: orange;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+.plan {
+    background-color: #222;
+    border: 2px solid orange;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+.plans-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.plan {
+    width: 200px;
+}
+#home {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #222;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+#home p {
+    font-size: 20px;
+}
+#about {
+    background-color: #222;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+#services {
+    background-color: #222;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+#services li {
+    padding: 8px;
+    color: white;
+}
+#contact {
+    background-color: #222;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+#contact p {
+    font-size: 18px;
+    color: white;
+}
+form {
+    background-color: #222;
+    padding: 30px;
+    margin: 20px;
+    border: 2px solid orange;
+    border-radius: 15px;
+}
+
+input, select {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+}
+img {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border: 3px solid orange;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+}
+footer {
+    background-color: #222;
+    color: orange;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .plan {
+        width: 100%;
+    }
+
+    input, select {
+        max-width: 100%;
+    }
+}
+#gallery {
+    background-color: #222;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+#gallery img {
+    width: 250px;
+    height: 180px;
+    margin: 10px;
+}
+#gallery img {
+    transition: 0.3s;
+}
+
+#gallery img:hover {
+    transform: scale(1.08);
+}
